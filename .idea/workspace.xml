@@ -4,11 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7b681f53-3053-40df-9633-29615e2d46a7" name="Changes" comment="solve day 1">
-      <change afterPath="$PROJECT_DIR$/day2/input.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/day2/problem1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/day2/problem2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/day2/testinput.txt" afterDir="false" />
+    <list default="true" id="7b681f53-3053-40df-9633-29615e2d46a7" name="Changes" comment="solve day 2">
+      <change afterPath="$PROJECT_DIR$/day3/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/problem1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/problem2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/testinput1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/testinput2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/testinput30.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -25,69 +27,69 @@
     &quot;assignee&quot;: &quot;SirVincelot24&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "git@github.com:SirVincelot24/AoC26.git",
-    "accountId": "e076f3a6-3b62-4706-bb14-6c4d857a1c02"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:SirVincelot24/AoC26.git&quot;,
+    &quot;accountId&quot;: &quot;e076f3a6-3b62-4706-bb14-6c4d857a1c02&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="8.393160876182362E-150" />
-      <entry key="MS500" value="1.5523025124522007E-30" />
-      <entry key="S2" value="4.991981004168772E-8" />
-      <entry key="S5" value="0.0022457185669257154" />
-      <entry key="S10" value="0.10058601506539082" />
-      <entry key="S30" value="1.9361305165960365" />
-      <entry key="S60" value="4.997567870632162" />
-      <entry key="M2" value="10.280990998541432" />
-      <entry key="M5" value="23.002613390241656" />
-      <entry key="M10" value="36.97073747452511" />
-      <entry key="M15" value="48.368375844539514" />
-      <entry key="M30" value="73.70898809586859" />
-      <entry key="H1" value="99.28807867726555" />
-      <entry key="H2" value="119.91287852402648" />
-      <entry key="H4" value="138.93981857752055" />
-      <entry key="D1" value="176.50565746781623" />
-      <entry key="W1" value="187.87854986225918" />
+      <entry key="MS100" value="4.578847701985753E-25" />
+      <entry key="MS500" value="2.3659281608394208E-5" />
+      <entry key="S2" value="0.1336712564717769" />
+      <entry key="S5" value="0.8530063792863677" />
+      <entry key="S10" value="1.8605710403516884" />
+      <entry key="S30" value="4.393959835422996" />
+      <entry key="S60" value="6.33817656137392" />
+      <entry key="M2" value="8.736499304815847" />
+      <entry key="M5" value="13.13448359242775" />
+      <entry key="M10" value="18.467891668581032" />
+      <entry key="M15" value="22.576399040813214" />
+      <entry key="M30" value="36.844217911237195" />
+      <entry key="H1" value="73.9624617492127" />
+      <entry key="H2" value="128.90604443458912" />
+      <entry key="H4" value="183.23842719140416" />
+      <entry key="D1" value="270.09974172965417" />
+      <entry key="W1" value="293.6712390877669" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000001" />
-      <entry key="S2" value="1.0005622502430553" />
-      <entry key="S5" value="1.0501210802213747" />
-      <entry key="S10" value="1.2270226879101074" />
-      <entry key="S30" value="1.8585745794627493" />
-      <entry key="S60" value="2.768014648319881" />
-      <entry key="M2" value="4.57115452450706" />
-      <entry key="M5" value="8.547333602285796" />
-      <entry key="M10" value="12.710471321886313" />
-      <entry key="M15" value="16.19307190993227" />
-      <entry key="M30" value="23.636804332015064" />
-      <entry key="H1" value="30.68360513411468" />
-      <entry key="H2" value="36.038190223040544" />
-      <entry key="H4" value="40.6086358023662" />
-      <entry key="D1" value="49.04390105874831" />
-      <entry key="W1" value="51.5366711147898" />
+      <entry key="MS100" value="1.0000000000472793" />
+      <entry key="MS500" value="1.008608633717786" />
+      <entry key="S2" value="1.3046864060209358" />
+      <entry key="S5" value="1.644983718987884" />
+      <entry key="S10" value="1.941399796733721" />
+      <entry key="S30" value="2.458961583293606" />
+      <entry key="S60" value="2.720851637554361" />
+      <entry key="M2" value="3.1657670828663176" />
+      <entry key="M5" value="5.042535856439963" />
+      <entry key="M10" value="7.98164037870804" />
+      <entry key="M15" value="10.149718115711922" />
+      <entry key="M30" value="16.08176410958318" />
+      <entry key="H1" value="28.8360849768091" />
+      <entry key="H2" value="46.378434242979" />
+      <entry key="H4" value="62.74870797034197" />
+      <entry key="D1" value="86.75282419922091" />
+      <entry key="W1" value="92.88709302083252" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="7.932152308166362E-4" />
-      <entry key="MS500" value="0.23981602983134384" />
-      <entry key="S2" value="0.7002010121450566" />
-      <entry key="S5" value="0.9130482856841103" />
-      <entry key="S10" value="1.239845906537291" />
-      <entry key="S30" value="3.728340185307401" />
-      <entry key="S60" value="7.704071956935642" />
-      <entry key="M2" value="14.791500352839382" />
-      <entry key="M5" value="31.494257122669655" />
-      <entry key="M10" value="49.63657593894381" />
-      <entry key="M15" value="64.52288785433132" />
-      <entry key="M30" value="97.317264289378" />
-      <entry key="H1" value="129.95300361721652" />
-      <entry key="H2" value="155.9399954910058" />
-      <entry key="H4" value="179.54211291763627" />
-      <entry key="D1" value="225.54823290096124" />
-      <entry key="W1" value="239.4150199277226" />
+      <entry key="MS100" value="4.716485981079526E-4" />
+      <entry key="MS500" value="0.21679977686277907" />
+      <entry key="S2" value="0.9502136934720107" />
+      <entry key="S5" value="2.1462009926842187" />
+      <entry key="S10" value="3.5578606301694107" />
+      <entry key="S30" value="6.735977452135088" />
+      <entry key="S60" value="8.988033392623409" />
+      <entry key="M2" value="11.856423264474367" />
+      <entry key="M5" value="18.14570601877726" />
+      <entry key="M10" value="26.42384566653551" />
+      <entry key="M15" value="32.704010068099386" />
+      <entry key="M30" value="52.90785633031231" />
+      <entry key="H1" value="102.78160169398264" />
+      <entry key="H2" value="175.27050149041423" />
+      <entry key="H4" value="245.97751520838383" />
+      <entry key="D1" value="356.85028503387383" />
+      <entry key="W1" value="386.5579805251983" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,15 +111,19 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "Shell Script.Unnamed.executor": "Run",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "/media/vincent/Data/IdeaProjects/AoC26/day2",
+    "last_opened_file_path": "/media/vincent/Data/IdeaProjects/AoC26/day3",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/day3" />
       <recent name="$PROJECT_DIR$/day2" />
       <recent name="$PROJECT_DIR$/day1" />
       <recent name="$PROJECT_DIR$" />
@@ -163,7 +169,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796137840837</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="solve day 2">
+      <option name="closed" value="true" />
+      <created>1796226464750</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796226464750</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -171,6 +185,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="solve day 1" />
-    <option name="LAST_COMMIT_MESSAGE" value="solve day 1" />
+    <MESSAGE value="solve day 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="solve day 2" />
   </component>
 </project>
